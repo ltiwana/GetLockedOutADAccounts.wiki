@@ -1,4 +1,5 @@
 # A New Active Directory Account Lockout Tool!
+## The Story Behind the Tool.
 Have you ever encountered an AD (Active Directory) account that continually gets locked-out and you don't know which system is causing the lockout?
 
 To give you a bit of a technical background, when an AD account is locked-out, it generates a security event on the Domain Controllers (DCs) which shows the affected user account, time of lockout and most important info, the system name or hostname that caused this lockout.
