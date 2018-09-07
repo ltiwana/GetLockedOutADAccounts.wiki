@@ -16,7 +16,7 @@
 
 * The app will only log off disconnected RDP session, not the active session.
 ![Main Page](https://github.com/ltiwana/GetLockedOutADAccounts/blob/master/Media/Images/6.jpg)
-![Main Page](https://github.com/ltiwana/GetLockedOutADAccounts/blob/master/Media/Images/7.jpg)
+![Main Page](https://github.com/ltiwana/GetLockedOutADAccounts/blob/master/Media/Images/8.jpg)
 
 * If the session is not active, then the app will disconnect it.
-![Main Page](https://github.com/ltiwana/GetLockedOutADAccounts/blob/master/Media/Images/8.jpg)
+![Main Page](https://github.com/ltiwana/GetLockedOutADAccounts/blob/master/Media/Images/9.jpg)
