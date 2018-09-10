@@ -38,4 +38,4 @@ So how does the tool work? To simplify, I have a front-end of VB.Net that connec
 * Input is optional, and you can start searching by just pressing enter or clicking the search button. The program shows all events for the selected date (which is the current date by default).
 * There is a Logoff option as well which is useful if the lock-out happened due to a disconnected RDP session. To use this option, you can right-click on a user record and select Logoff. The front-end program then runs another PowerShell script and supplies the username and client name values from the selected record. This script queries the server or workstation for any disconnected RDP session and attempts to log off that session. The only catch is that you need admin right to that remote system.
 
-The code will be uploaded to my GitHub profile.
+[Next Step](https://github.com/ltiwana/GetLockedOutADAccounts/wiki/How-to-install-a-Back-End-PowerShell).
