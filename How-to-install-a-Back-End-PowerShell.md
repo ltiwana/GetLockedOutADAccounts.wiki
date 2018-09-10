@@ -27,3 +27,5 @@ You should expect something like below:
 
 
 **If you have any confusion about the instruction make sure to raise an issue.**
+
+[Next Step.](https://github.com/ltiwana/GetLockedOutADAccounts/wiki/How-to-setup-Front-End)
