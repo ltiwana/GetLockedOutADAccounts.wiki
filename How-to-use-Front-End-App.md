@@ -1,4 +1,4 @@
-## App Flows
+## Apps Look and Feel - How to use Front-End App
 * After launching the App, select a date and hit enter or click search.
 ![Main Page](https://github.com/ltiwana/GetLockedOutADAccounts/blob/master/Media/Images/1.jpg)
 
