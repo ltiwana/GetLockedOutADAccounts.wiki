@@ -22,7 +22,7 @@ Below are few additional reasons why I went through the trouble of creating this
 
 So how does the tool work? To simplify, I have a front-end of VB.Net that connects to CSV data files and at the back-end, a PowerShell script that stores lockout events in these CSV data files.
 
-### [Back-End](https://github.com/ltiwana/GetLockedOutADAccounts/wiki/How-to-install-a-Back-End-PowerShell)
+### [Back-End:](https://github.com/ltiwana/GetLockedOutADAccounts/wiki/How-to-install-a-Back-End-PowerShell)
 
 * I have a PowerShell script that runs every 5 minutes and queries locked-out security events on all available DCs (through a scheduled task).
 * Based on the returned information, the script then makes sure that there are no duplicates and sorts the events from new to old.
@@ -30,7 +30,7 @@ So how does the tool work? To simplify, I have a front-end of VB.Net that connec
 * Next, it looks for any events that do not belong to the current day and moves any events to CSV files relative to the date of the events. 
 * The end goal is to have one CSV file per day that only contains locked-out events for that day. 
 
-### Front-End:
+### [Front-End:](https://github.com/ltiwana/GetLockedOutADAccounts/wiki/How-to-setup-Front-End)
 
 * The vb.net app gives you the option to enter a username and select a date to search event by date (default is the current date).
 * There is also an option to show all events. It's useful especially if you want to see locked-out events for a specific user for the current date and all past days.
