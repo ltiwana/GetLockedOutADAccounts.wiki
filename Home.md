@@ -22,7 +22,7 @@ Below are few additional reasons why I went through the trouble of creating this
 
 So how does the tool work? To simplify, I have a front-end of VB.Net that connects to CSV data files and at the back-end, a PowerShell script that stores lockout events in these CSV data files.
 
-### Back-End:
+### [Back-End](https://github.com/ltiwana/GetLockedOutADAccounts/wiki/How-to-install-a-Back-End-PowerShell)
 
 * I have a PowerShell script that runs every 5 minutes and queries locked-out security events on all available DCs (through a scheduled task).
 * Based on the returned information, the script then makes sure that there are no duplicates and sorts the events from new to old.
